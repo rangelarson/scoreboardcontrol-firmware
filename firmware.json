@@ -1,14 +1,3 @@
 {
-  "boards": {
-    "E1003": {
-      "version": "1.1",
-      "file": "E1003-1.1.bin",
-      "notes": "Shows the firmware version on the start screen."
-    },
-    "E1001": {
-      "version": "1.1",
-      "file": "E1001-1.1.bin",
-      "notes": "Shows the firmware version on the start screen."
-    }
-  }
+  "boards": {}
 }
