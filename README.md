@@ -11,6 +11,12 @@ version. Nothing installs until the person taps **Install**.
 
 ## Publishing a new version
 
+Build settings (Tools menu, in *each* sketch window — they can differ):
+Board **XIAO_ESP32S3**, PSRAM **OPI PSRAM**, Flash Size **8MB**,
+Partition Scheme **Default with spiffs (3MB APP/1.5MB SPIFFS)**.
+Without OPI PSRAM the ScoreboardControl 10 can't start. Check
+`build/<board>/build.options.json` before publishing.
+
 1. In the sketch, raise `FIRMWARE_VERSION` (for example `"1.2"`).
 2. Arduino IDE: **Sketch → Export Compiled Binary**. In the sketch's
    `build` folder, take the file ending in `.ino.bin` (not `.merged.bin`
